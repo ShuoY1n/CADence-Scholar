@@ -2,6 +2,8 @@
 
 RAG assistant for research papers: upload PDFs, ask questions and get cited answers. Mainly used for my CAD research.
 
+https://github.com/user-attachments/assets/7311dbad-ffdb-4849-ab1e-a5a16d358a8c
+
 ## Tech stack
 
 - **API:** FastAPI
